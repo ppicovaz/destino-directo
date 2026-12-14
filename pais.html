@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>País · Destino Directo</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
+
 <body>
     <header>
         <a href="index.html" class="logo">Destino Directo</a>
@@ -17,13 +19,28 @@
     </header>
 
     <main>
-        <h1>Ficha del país</h1>
-        <p>Información detallada sobre el país que has seleccionado.</p>
+        <p id="mensaje">Cargando...</p>
+        <section id="ficha" class="ficha">
+            IMAGEN_BANDERA
+            <div class="datos">
+                <h1 id="nombre"></h1>
+                <p>Capital: <span id="capital"></span></p>
+                <p>Población: <span id="poblacion"></span></p>
+                <p>Continente: <span id="continente"></span></p>
+                <p>Moneda: <span id="moneda"></span></p>
+            </div>
+            <div class="tiempo">
+                <h2>El tiempo ahora</h2>
+                <p>Temperatura: <span id="temperatura"></span></p>
+                <p>Viento: <span id="viento"></span></p>
+            </div>
+        </section>
     </main>
 
     <footer>
         <p>Destino Directo · Pablo, Miguel y Gonzalo · 2026</p>
     </footer>
-    
+
 </body>
+
 </html>
