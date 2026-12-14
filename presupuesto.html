@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,18 +12,68 @@
         <nav>
             <a href="index.html">Inicio</a>
             <a href="destinos.html">Destinos</a>
-            <a href="presupuesto.html">Presupuesto</a>
+            <a href="presupuesto.html" class="activo">Presupuesto</a>
         </nav>
     </header>
 
     <main>
         <h1>Calcula tu presupuesto</h1>
         <p>Estima los costos de tu viaje según el destino y la duración.</p>
+
+        <section class="tarjeta caja-formulario">
+            <form id="form-presupuesto">
+                <div class="campo">
+                    <label for="cantidad">Cantidad en euros (€):</label>
+                    <input type="number" id="cantidad" name="cantidad" step="0.01">
+                </div>
+
+                <div class="campo">
+                    <label for="moneda">Moneda destino:</label>
+                    <select id="moneda" name="moneda">
+                        <option value="USD" selected>USD - Dólar estadounidense</option>
+                        <option value="GBP">GBP - Libra esterlina</option>
+                        <option value="JPY">JPY - Yen japonés</option>
+                        <option value="CHF">CHF - Franco suizo</option>
+                        <option value="MXN">MXN - Peso mexicano</option>
+                        <option value="CAD">CAD - Dólar canadiense</option>
+                        <option value="AUD">AUD - Dólar australiano</option>
+                        <option value="BRL">BRL - Real brasileño</option>
+                        <option value="ISK">ISK - Corona islandesa</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="dias">Días de viaje (opcional):</label>
+                    <input type="number" id="dias" name="dias">
+                </div>
+
+                <div class="campo">
+                    <label for="gasto-diario">Gasto diario estimado en euros (opcional):</label>
+                    <input type="number" id="gasto-diario" name="gasto-diario" step="0.01">
+                </div>
+
+                <button type="submit" class="boton">Calcular</button>
+            </form>
+
+            <p id="mensaje-error" class="error" hidden></p>
+            <p id="mensaje-cargando" class="cargando" hidden>Cargando...</p>
+        </section>
+
+        <div id="resultado" class="tarjeta caja-resultado" hidden>
+            <h2>Resultado del presupuesto</h2>
+            <p id="res-cambio"></p>
+            <p id="res-conversion"></p>
+            <p id="res-viaje" hidden></p>
+            <p id="res-total-euros" hidden></p>
+            <p id="res-total-moneda" hidden></p>
+            <p id="res-fecha" class="fecha-cambio"></p>
+        </div>
     </main>
 
     <footer>
         <p>Destino Directo · Pablo, Miguel y Gonzalo · 2026</p>
     </footer>
-    
+
+    <script src="js/presupuesto.js"></script>
 </body>
 </html>

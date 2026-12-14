@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,20 +10,63 @@
     <header>
         <a href="index.html" class="logo">Destino Directo</a>
         <nav>
-            <a href="index.html">Inicio</a>
+            <a href="index.html" class="activo">Inicio</a>
             <a href="destinos.html">Destinos</a>
             <a href="presupuesto.html">Presupuesto</a>
         </nav>
     </header>
 
     <main>
-        <h1>Descubre tu próximo destino</h1>
-        <p>Busca un país, mira el tiempo que hace ahora mismo y calcula tu presupuesto.</p>
+        <section class="bienvenida">
+            <h1>Descubre tu próximo destino</h1>
+            <p>Busca un país, mira el tiempo que hace ahora mismo y calcula tu presupuesto.</p>
+            <a href="destinos.html" class="boton">Ver destinos</a>
+        </section>
+
+        <section class="recomendados">
+            <h2>Destinos recomendados</h2>
+            <div class="rejilla-recomendados">
+                <article class="tarjeta tarjeta-recomendada">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=800&h=500&q=80" alt="Calle luminosa en Madrid, España">
+                        <h3>España</h3>
+                        <p>Buen tiempo todo el año, playas muy distintas y ciudades llenas de vida para recorrer a pie.</p>
+                    </div>
+                    <a href="pais.html?pais=Spain" class="boton">Ver país</a>
+                </article>
+
+                <article class="tarjeta tarjeta-recomendada">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&h=500&q=80" alt="Templo tradicional en Kioto, Japón">
+                        <h3>Japón</h3>
+                        <p>Mezcla única de templos antiguos, comida increíble y ciudades modernas como Tokio o Kioto.</p>
+                    </div>
+                    <a href="pais.html?pais=Japan" class="boton">Ver país</a>
+                </article>
+
+                <article class="tarjeta tarjeta-recomendada">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=800&h=500&q=80" alt="El Coliseo de Roma, Italia">
+                        <h3>Italia</h3>
+                        <p>Historia en cada esquina, paisajes preciosos y una gastronomía que nunca falla.</p>
+                    </div>
+                    <a href="pais.html?pais=Italy" class="boton">Ver país</a>
+                </article>
+
+                <article class="tarjeta tarjeta-recomendada">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&h=500&q=80" alt="Cascada natural en Islandia">
+                        <h3>Islandia</h3>
+                        <p>Volcanes, cascadas enormes y aguas termales en plena naturaleza salvaje.</p>
+                    </div>
+                    <a href="pais.html?pais=Iceland" class="boton">Ver país</a>
+                </article>
+            </div>
+        </section>
     </main>
 
     <footer>
         <p>Destino Directo · Pablo, Miguel y Gonzalo · 2026</p>
     </footer>
-    
 </body>
 </html>

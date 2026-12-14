@@ -88,3 +88,140 @@ footer {
 /* ===== Miguel: destinos.html ===== */
 
 /* ===== Gonzalo: index.html y presupuesto.html ===== */
+nav a.activo {
+  color: var(--color-secundario);
+  font-weight: bold;
+  border-bottom: 2px solid var(--color-secundario);
+}
+
+.bienvenida {
+  background: var(--color-tarjeta);
+  border-radius: var(--radio);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bienvenida h1 {
+  margin-top: 0;
+  color: var(--color-principal);
+}
+
+.bienvenida p {
+  margin-bottom: 1.5rem;
+}
+
+.recomendados h2 {
+  color: var(--color-principal);
+  margin-bottom: 1rem;
+}
+
+.rejilla-recomendados {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.tarjeta-recomendada {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tarjeta-recomendada img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.tarjeta-recomendada h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: var(--color-principal);
+}
+
+.tarjeta-recomendada p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.tarjeta-recomendada .boton {
+  width: fit-content;
+}
+
+.caja-formulario {
+  max-width: 550px;
+  padding: 1.5rem;
+}
+
+.campo {
+  margin-bottom: 1rem;
+}
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.boton:hover {
+  background: #eab308;
+}
+
+.error {
+  color: #b91c1c;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.cargando {
+  color: var(--color-principal);
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.caja-resultado {
+  max-width: 550px;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+}
+
+.caja-resultado h2 {
+  margin-top: 0;
+  color: var(--color-principal);
+}
+
+.caja-resultado p {
+  margin: 0.5rem 0;
+}
+
+.fecha-cambio {
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 780px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .rejilla-recomendados {
+    grid-template-columns: 1fr;
+  }
+}
