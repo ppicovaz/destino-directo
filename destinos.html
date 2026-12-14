@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,19 +11,54 @@
         <a href="index.html" class="logo">Destino Directo</a>
         <nav>
             <a href="index.html">Inicio</a>
-            <a href="destinos.html">Destinos</a>
+            <a href="destinos.html" class="activo">Destinos</a>
             <a href="presupuesto.html">Presupuesto</a>
         </nav>
     </header>
 
     <main>
-        <h1>Busca tu destino</h1>
-        <p>Busca un país, mira el tiempo que hace ahora mismo y calcula tu presupuesto.</p>
+        <section class="destinos-cabecera">
+            <h1>Busca tu destino</h1>
+            <p>Filtra por nombre o continente y abre la ficha de cualquier país para ver sus datos y el tiempo actual.</p>
+        </section>
+
+        <section aria-label="Buscador de destinos">
+            <form id="form-busqueda" class="buscador">
+                <div class="campo-busqueda">
+                    <label for="input-nombre">Nombre del país</label>
+                    <input type="text" id="input-nombre" name="nombre" placeholder="Ej: España, Japón, Brasil...">
+                </div>
+
+                <div class="campo-busqueda">
+                    <label for="select-continente">Continente</label>
+                    <select id="select-continente" name="continente">
+                        <option value="">Todos los continentes</option>
+                        <option value="Europe">Europa</option>
+                        <option value="Americas">América</option>
+                        <option value="Asia">Asia</option>
+                        <option value="Africa">África</option>
+                        <option value="Oceania">Oceanía</option>
+                    </select>
+                </div>
+
+                <div class="botones-busqueda">
+                    <button type="submit" class="boton">Buscar</button>
+                    <button type="button" id="btn-limpiar" class="boton boton-secundario">Ver todos</button>
+                </div>
+            </form>
+
+            <p id="mensaje-estado" class="mensaje-estado" aria-live="polite">Cargando destinos...</p>
+        </section>
+
+        <section aria-label="Resultados de destinos">
+            <div id="grid-destinos" class="grid-destinos"></div>
+        </section>
     </main>
 
     <footer>
         <p>Destino Directo · Pablo, Miguel y Gonzalo · 2026</p>
     </footer>
-    
+
+    <script src="js/destinos.js"></script>
 </body>
 </html>
