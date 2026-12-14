@@ -86,5 +86,180 @@ footer {
 /* ===== Pablo: pais.html ===== */
 
 /* ===== Miguel: destinos.html ===== */
+nav a.activo {
+  color: var(--color-secundario);
+  text-decoration: underline;
+}
+
+.destinos-cabecera {
+  margin-bottom: 1.5rem;
+}
+
+.destinos-cabecera h1 {
+  margin: 0 0 0.4rem 0;
+  color: var(--color-principal);
+}
+
+.destinos-cabecera p {
+  margin: 0;
+}
+
+.buscador {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  background: var(--color-tarjeta);
+  border-radius: var(--radio);
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.campo-busqueda {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.campo-busqueda label {
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.campo-busqueda input,
+.campo-busqueda select {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: white;
+  color: var(--color-texto);
+}
+
+.campo-busqueda input:focus,
+.campo-busqueda select:focus {
+  outline: none;
+  border-color: var(--color-principal);
+}
+
+.botones-busqueda {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.botones-busqueda .boton {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.botones-busqueda .boton:hover {
+  background: #eab308;
+}
+
+.boton-secundario {
+  background: #e2e8f0;
+  color: var(--color-texto);
+}
+
+.botones-busqueda .boton-secundario:hover {
+  background: #cbd5e1;
+}
+
+.mensaje-estado {
+  margin: 1rem 0 1.5rem 0;
+  font-weight: 600;
+  color: var(--color-principal);
+}
+
+.mensaje-estado.error {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #b91c1c;
+}
+
+.grid-destinos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.tarjeta-destino {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  border: 2px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tarjeta-destino:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(30, 64, 175, 0.16);
+  border-color: var(--color-principal);
+}
+
+.bandera-destino {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  display: block;
+}
+
+.tarjeta-destino h2 {
+  margin: 0.25rem 0 0 0;
+  font-size: 1.2rem;
+  color: var(--color-principal);
+}
+
+.tarjeta-destino p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.etiqueta-continente {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--color-fondo);
+  color: var(--color-principal);
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+@media screen and (max-width: 900px) {
+  .grid-destinos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .buscador {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem;
+  }
+
+  .campo-busqueda {
+    flex: none;
+    width: 100%;
+  }
+
+  .botones-busqueda .boton {
+    flex: 1;
+    text-align: center;
+  }
+
+  .grid-destinos {
+    grid-template-columns: 1fr;
+  }
+}
 
 /* ===== Gonzalo: index.html y presupuesto.html ===== */
