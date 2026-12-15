@@ -84,6 +84,48 @@ footer {
 }
 
 /* ===== Pablo: pais.html ===== */
+.ficha {
+  gap 2rem align-items: center;
+  display: flex
+}
+
+#bandera {
+  border-radius: 8px;
+  width: 300px;
+}
+
+#nombre {
+  font-style: bold;
+  size: 3rem;
+  color: #1e4fa3;
+}
+
+.datos p {
+  font-weight: bold;
+}
+
+.tiempo p {
+  font-weight: bold;
+}
+
+.datos span {
+  font-weight: normal;
+}
+
+.tiempo span {
+  font-weight: normal;
+}
+
+@media (max-width: 768px) {
+  .ficha {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #bandera {
+    width: 100%;
+  }
+}
 
 /* ===== Miguel: destinos.html ===== */
 nav a.activo {
