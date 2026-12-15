@@ -86,7 +86,7 @@ footer {
 /* ===== Pablo: pais.html ===== */
 .ficha {
   gap: 2rem;
-  align-items: center;
+  align-items: stretch;
   display: flex;
 }
 
@@ -126,6 +126,23 @@ footer {
   #bandera {
     width: 100%;
   }
+}
+
+.datos,
+.tiempo {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.tiempo {
+  border-top: 5px solid var(--color-principal);
+}
+
+#nombre,
+.tiempo h2 {
+  margin-top: 0;
 }
 
 /* ===== Miguel: destinos.html ===== */
