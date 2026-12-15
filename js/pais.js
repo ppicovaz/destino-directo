@@ -20,6 +20,17 @@ async function cargarPais() {
         document.getElementById("continente").textContent = datos.region;
         document.getElementById("bandera").src = datos.flags.png;
 
+        const urlTiempo = "https://api.open-meteo.com/v1/forecast?latitude=" + datos.latlng[0] + "&longitude=" + datos.latlng[1] + "&current=temperature_2m,wind_speed_10m";
+        const respuestaTiempo = await fetch(urlTiempo);
+
+        if (!respuestaTiempo.ok) {
+            throw new Error("Error HTTP: " + respuestaTiempo.status);
+        }
+
+        const tiempo = await respuestaTiempo.json();
+
+        document.getElementById("temperatura").textContent = tiempo.current.temperature_2m + " °C";
+        document.getElementById("viento").textContent = tiempo.current.wind_speed_10m + " km/h";
         mensaje.textContent = "";
     } catch (error) {
         mensaje.textContent = "No se ha podido cargar el país.";
