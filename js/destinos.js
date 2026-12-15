@@ -48,6 +48,19 @@ function mostrarMensaje(texto, esError = false) {
   }
 }
 
+function obtenerUrlBandera(pais) {
+  if (pais.flags && pais.flags.png && pais.flags.png.includes("flagcdn.com")) {
+    return pais.flags.png;
+  }
+  if (pais.alpha2Code) {
+    return `https://flagcdn.com/w320/${pais.alpha2Code.toLowerCase()}.png`;
+  }
+  if (pais.flags && pais.flags.svg) {
+    return pais.flags.svg;
+  }
+  return "";
+}
+
 function crearTarjetaPais(pais) {
   const nombreEs = obtenerNombreEspanol(pais);
   const continenteEs = nombresContinentes[pais.region] || pais.region || "Sin continente";
@@ -59,12 +72,22 @@ function crearTarjetaPais(pais) {
   enlace.href = `pais.html?pais=${encodeURIComponent(pais.alpha2Code)}`;
   enlace.className = "tarjeta tarjeta-destino";
 
-  if (pais.flags && pais.flags.png) {
+  const urlBandera = obtenerUrlBandera(pais);
+  if (urlBandera) {
     const bandera = document.createElement("img");
-    bandera.src = pais.flags.png;
+    bandera.src = urlBandera;
     bandera.alt = `Bandera de ${nombreEs}`;
     bandera.className = "bandera-destino";
     bandera.loading = "lazy";
+    bandera.addEventListener(
+      "error",
+      () => {
+        if (pais.flags && pais.flags.svg && bandera.src !== pais.flags.svg) {
+          bandera.src = pais.flags.svg;
+        }
+      },
+      { once: true }
+    );
     enlace.appendChild(bandera);
   }
 
