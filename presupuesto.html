@@ -23,8 +23,13 @@
         <section class="tarjeta caja-formulario">
             <form id="form-presupuesto">
                 <div class="campo">
-                    <label for="cantidad">Cantidad en euros (€):</label>
-                    <input type="number" id="cantidad" name="cantidad" step="0.01">
+                    <label for="dinero">¿Cuánto dinero tienes? (€):</label>
+                    <input type="number" id="dinero" name="dinero" step="0.01">
+                </div>
+
+                <div class="campo">
+                    <label for="precio-viaje">Precio del viaje (€):</label>
+                    <input type="number" id="precio-viaje" name="precio-viaje" step="0.01">
                 </div>
 
                 <div class="campo">
@@ -62,10 +67,11 @@
         <div id="resultado" class="tarjeta caja-resultado" hidden>
             <h2>Resultado del presupuesto</h2>
             <p id="res-cambio"></p>
-            <p id="res-conversion"></p>
+            <p id="res-precio"></p>
             <p id="res-viaje" hidden></p>
             <p id="res-total-euros" hidden></p>
             <p id="res-total-moneda" hidden></p>
+            <p id="res-balance" hidden></p>
             <p id="res-fecha" class="fecha-cambio"></p>
         </div>
     </main>

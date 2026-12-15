@@ -424,6 +424,16 @@ nav a.activo {
   font-size: 0.9rem;
 }
 
+.balance-ok {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.balance-falta {
+  color: #b91c1c;
+  font-weight: bold;
+}
+
 @media screen and (max-width: 780px) {
   header {
     flex-direction: column;
