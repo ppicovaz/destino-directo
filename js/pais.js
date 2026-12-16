@@ -15,10 +15,14 @@ async function cargarPais() {
 
         document.getElementById("nombre").textContent = datos.translations.es;
         document.getElementById("capital").textContent = datos.capital;
-        document.getElementById("poblacion").textContent = datos.population;
-        document.getElementById("moneda").textContent = datos.currencies[0].name;
+        document.getElementById("poblacion").textContent = datos.population.toLocaleString("es-ES");
+        if (datos.currencies) {
+            document.getElementById("moneda").textContent = datos.currencies[0].name;
+        } else {
+            document.getElementById("moneda").textContent = "No tiene";
+        }
         document.getElementById("continente").textContent = datos.region;
-        document.getElementById("bandera").src = datos.flags.png;
+        document.getElementById("bandera").src = "https://flagcdn.com/w320/" + codigo.toLowerCase() + ".png";
 
         const urlTiempo = "https://api.open-meteo.com/v1/forecast?latitude=" + datos.latlng[0] + "&longitude=" + datos.latlng[1] + "&current=temperature_2m,wind_speed_10m";
         const respuestaTiempo = await fetch(urlTiempo);

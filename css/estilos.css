@@ -85,14 +85,18 @@ footer {
 
 /* ===== Pablo: pais.html ===== */
 .ficha {
-  gap: 2rem;
-  align-items: stretch;
   display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
 }
 
 #bandera {
-  border-radius: 8px;
   width: 300px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
 #nombre {
@@ -101,18 +105,29 @@ footer {
   color: #1e4fa3;
 }
 
-.datos p {
-  font-weight: bold;
+#nombre,
+.tiempo h2 {
+  margin-top: 0;
 }
 
+.datos,
+.tiempo {
+  background-color: white;
+  padding: 1.75rem 2rem;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.datos p,
 .tiempo p {
   font-weight: bold;
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f5f9;
 }
 
-.datos span {
-  font-weight: normal;
-}
-
+.datos span,
 .tiempo span {
   font-weight: normal;
 }
@@ -126,23 +141,6 @@ footer {
   #bandera {
     width: 100%;
   }
-}
-
-.datos,
-.tiempo {
-  background-color: white;
-  padding: 1.5rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
-
-.tiempo {
-  border-top: 5px solid var(--color-principal);
-}
-
-#nombre,
-.tiempo h2 {
-  margin-top: 0;
 }
 
 /* ===== Miguel: destinos.html ===== */
