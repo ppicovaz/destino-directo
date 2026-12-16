@@ -102,7 +102,7 @@ footer {
 #nombre {
   font-weight: bold;
   font-size: 3rem;
-  color: #1e4fa3;
+  color: var(--color-principal);
 }
 
 #nombre,
